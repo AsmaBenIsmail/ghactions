@@ -11,3 +11,9 @@ jobs:
     steps:
       - name: test message
         run: echo "Hey there !!"
+
+      - name: Checkout repo
+        uses: actions/checkout@v6-beta
+
+      - name: Check repo files
+        run: ls -la
